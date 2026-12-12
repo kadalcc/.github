@@ -4,6 +4,7 @@
 
 An AI product studio in Chennai, India. We build AI products end to end: the model work, the platform under it, the UI on top. Then we ship them and keep them running.
 
+- **Kadal Learn**: free, hand-drawn lessons on the ideas tech interviews ask about: algorithms, system design, code design and AI, each traced step by step with the code. https://learn.kadal.cc/?ref=github
 - **Our products:** [Kadal Deck](https://deck.kadal.cc), the AI presentation app. Make slides with AI, rehearse them, and present them live while your audience joins from their phones. Launched on Product Hunt on 27 Oct 2026.
 - **Our shop:** [Kadal Store](https://store.kadal.cc/?ref=github): printable planners and stationery, music and sound effects, WebGL shaders, seamless patterns, 3D and LUTs. Pay once, keep the files.
 - **Open source:** [Kadal UI](https://ui.kadal.cc), React components for power users: a data grid on TanStack Table v9 and shadcn/ui that one command copies into your project ([kadalcc/ui](https://github.com/kadalcc/ui), MIT). The Deck engine is [kadalcc/deck](https://github.com/kadalcc/deck) (AGPL-3.0), on npm as [@kadal/deck](https://www.npmjs.com/package/@kadal/deck), with the desktop app on [Homebrew](https://github.com/kadalcc/homebrew-tap) and [Scoop](https://github.com/kadalcc/scoop-bucket).
